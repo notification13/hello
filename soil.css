@@ -1,0 +1,373 @@
+.body-soil {
+  background-color: #edeae2;
+}
+
+.after-nav {
+  font-family: chead;
+  color: #22341E;
+}
+
+.navbar {
+    padding: 0.5rem 2rem;
+}
+
+.nav-link {
+    padding: 0 10px;
+    font-size: 18px;
+}
+
+.nav-item {
+    margin: 0 10px;
+}
+
+.navbar a {
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.navbar a:hover {
+    transform: scale(1.07);
+    color: #4c583e !important;
+    background-color: #D8CCB3;
+}
+
+
+.hero {
+  background: linear-gradient(rgba(70, 90, 40, 0.7), rgba(70, 90, 40, 0.7)),
+    url('https://images.unsplash.com/photo-1589923188900-3e2e3d8de4c5?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+  border-bottom-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+}
+
+.hero h1 {
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+  font-family: chead;
+  color: #22341E;
+}
+
+.org,
+.fertilizer {
+  border-radius: 50%;
+  height: 230px;
+  width: 230px;
+  object-fit: cover;
+  margin: 10px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.org:hover,
+.fertilizer:hover {
+  transform: scale(1.05);
+}
+
+
+/* ------------ soil with loading page animatio----------------------------- */
+
+.loader-wrapper {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #2d5016 0%, #4a7c2a 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      transition: opacity 0.5s ease, visibility 0.5s ease;
+    }
+
+    .loader-wrapper.fade-out {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    .loader-content {
+      text-align: center;
+      color: white;
+    }
+
+    .seed-container {
+      position: relative;
+      width: 150px;
+      height: 200px;
+      margin: 0 auto 30px;
+    }
+
+    .soil-line {
+      position: absolute;
+      bottom: 80px;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: #8b7355;
+      border-radius: 2px;
+    }
+
+    .seed {
+      position: absolute;
+      bottom: 85px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 12px;
+      height: 16px;
+      background: #d4a574;
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+      animation: plant-seed 1.5s ease forwards;
+    }
+
+    @keyframes plant-seed {
+      0% {
+        bottom: 150px;
+        opacity: 0;
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        bottom: 85px;
+      }
+    }
+
+    .sprout {
+      position: absolute;
+      bottom: 85px;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0;
+      animation: grow-sprout 2s ease 1.5s forwards;
+    }
+
+    .stem {
+      width: 4px;
+      height: 0;
+      background: linear-gradient(to top, #6b8e23, #9acd32);
+      margin: 0 auto;
+      border-radius: 2px;
+      animation: grow-stem 1.5s ease 1.8s forwards;
+    }
+
+    @keyframes grow-stem {
+      to {
+        height: 60px;
+      }
+    }
+
+    .leaves {
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0;
+      animation: show-leaves 0.8s ease 3s forwards;
+    }
+
+    .leaf {
+      position: absolute;
+      width: 25px;
+      height: 15px;
+      background: #7cb342;
+      border-radius: 0 100% 0 100%;
+    }
+
+    .leaf-left {
+      left: -20px;
+      transform: rotate(-45deg);
+      animation: sway-left 2s ease-in-out 3.5s infinite;
+    }
+
+    .leaf-right {
+      right: -20px;
+      transform: rotate(45deg) scaleX(-1);
+      animation: sway-right 2s ease-in-out 3.5s infinite;
+    }
+
+    .leaf-top {
+      top: -15px;
+      left: 50%;
+      transform: translateX(-50%) rotate(0deg);
+      width: 22px;
+      height: 18px;
+      background: #8bc34a;
+      animation: sway-top 2s ease-in-out 3.5s infinite;
+    }
+
+    .leaf-mid-left {
+      left: -15px;
+      top: 8px;
+      width: 20px;
+      height: 12px;
+      transform: rotate(-60deg);
+      background: #7cb342;
+      animation: sway-mid-left 2s ease-in-out 3.5s infinite;
+    }
+
+    .leaf-mid-right {
+      right: -15px;
+      top: 8px;
+      width: 20px;
+      height: 12px;
+      transform: rotate(60deg) scaleX(-1);
+      background: #7cb342;
+      animation: sway-mid-right 2s ease-in-out 3.5s infinite;
+    }
+
+    @keyframes show-leaves {
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes grow-sprout {
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes sway-left {
+      0%, 100% {
+        transform: rotate(-45deg);
+      }
+      50% {
+        transform: rotate(-55deg);
+      }
+    }
+
+    @keyframes sway-right {
+      0%, 100% {
+        transform: rotate(45deg) scaleX(-1);
+      }
+      50% {
+        transform: rotate(55deg) scaleX(-1);
+      }
+    }
+
+    @keyframes sway-top {
+      0%, 100% {
+        transform: translateX(-50%) rotate(0deg);
+      }
+      50% {
+        transform: translateX(-50%) rotate(5deg);
+      }
+    }
+
+    @keyframes sway-mid-left {
+      0%, 100% {
+        transform: rotate(-60deg);
+      }
+      50% {
+        transform: rotate(-70deg);
+      }
+    }
+
+    @keyframes sway-mid-right {
+      0%, 100% {
+        transform: rotate(60deg) scaleX(-1);
+      }
+      50% {
+        transform: rotate(70deg) scaleX(-1);
+      }
+    }
+
+    .loader-text {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      margin-bottom: 15px;
+      animation: fade-in 0.8s ease;
+    }
+
+    .loader-subtext {
+      font-size: 16px;
+      opacity: 0.9;
+      animation: fade-in 0.8s ease 0.3s backwards;
+    }
+
+    .loading-dots {
+      display: inline-block;
+      animation: dots 1.5s steps(4, end) infinite;
+    }
+
+    @keyframes dots {
+      0%, 20% {
+        content: '.';
+      }
+      40% {
+        content: '..';
+      }
+      60%, 100% {
+        content: '...';
+      }
+    }
+
+    @keyframes fade-in {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .progress-bar-custom {
+      width: 250px;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 10px;
+      overflow: hidden;
+      margin: 25px auto 0;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #9acd32, #7cb342);
+      width: 0;
+      border-radius: 10px;
+      animation: fill-progress 4s ease forwards;
+    }
+
+    @keyframes fill-progress {
+      to {
+        width: 100%;
+      }
+    }
+
+    .main-content {
+      opacity: 0;
+      animation: show-content 0.6s ease 0.3s forwards;
+    }
+
+    @keyframes show-content {
+      to {
+        opacity: 1;
+      }
+    }

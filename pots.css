@@ -1,0 +1,331 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    padding: 0.5rem 2rem;
+}
+
+.nav-link {
+    padding: 0 10px;
+    font-size: 18px;
+}
+
+.nav-item {
+    margin: 0 10px;
+}
+
+.navbar a {
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.navbar a:hover {
+    transform: scale(1.07);
+    color: #4c583e !important;
+    background-color: #D8CCB3;
+
+}
+
+.after-nav-pot-hang{
+    font-family: chead;
+    color: #2C3424;
+}
+.befor-nav{
+background-color: #edeae2;
+}
+
+.classss{
+    border-top: #2C3424 solid;
+    border-bottom: #2C3424 solid;
+    background-color:#dae8d8;
+}
+
+.ph-cont-1{
+    background-color: #dae8d8;
+    border-top:#2C3424 solid ;
+    border-bottom:#2C3424 solid ;
+}
+
+.pots-bg-sec{
+    background: url(pots/background/croped-img.jpeg);
+    background-position: center;
+    background-repeat:no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.pots-bg-para{
+        padding: 144px 398px 0px 24px;
+}
+
+.pots-last-div{
+padding: 14px 20px 0px 40px;
+background-color:#dae8d8;
+}
+
+.hangers-bg-section{
+     background: url(pots/background/croped-img.jpeg);
+    background-position: end;
+    background-repeat:no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+/* //////////////////////modal//////////////////// */
+
+/* Modal styling fixes */
+.modal-dialog {
+    max-width: 600px;
+}
+
+.modal-header {
+    font-family: chead;
+    background: #39422e;
+    color: white;
+    border-bottom: none;
+}
+.modal-header .btn-close {
+    background-color: white;
+    opacity: 1;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+}
+
+.modal-header .btn-close:hover {
+    background-color: #f8f9fa;
+    transform: rotate(90deg);
+    transition: all 0.3s ease;
+}
+
+.modal-title {
+    font-family: "Dancing Script", cursive;
+    font-weight: 600;
+}
+
+.modal-body {
+    padding: 30px;
+}
+
+.modal-body h4 {
+    color: palevioletred;
+    margin-bottom: 15px;
+    font-family: "Dancing Script", cursive;
+}
+
+.modal-body p {
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.modal-footer {
+    border-top: 1px solid #dee2e6;
+    padding: 15px 30px;
+}
+
+.modal-backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* //////////////////////modal//////////////////// */
+
+
+footer a:hover {
+    color: #D8CCB3 !important;
+}
+
+
+footer h5, footer h6 {
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+footer p, footer li a {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.8;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+}
+
+footer ul li a {
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+footer ul li a:hover {
+    color: #D8CCB3 !important;
+    transform: translateX(4px);
+}
+ 
+/* for footer */
+ .animated-footer {
+  opacity: 0;
+  transform: translateY(50px) scale(0.95);
+  transition: all 1s ease-out;
+}
+
+.animated-footer.active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+  /* //////////////////animations////////////////////////////  
+-----------------------------fadein--------------------- */
+.fade-section {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease-out;
+}
+
+.fade-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* -----------------------slide left-------------------------------------- */
+.slide-left {
+    opacity: 0;
+    transform: translateX(-60px);
+    transition: all 0.9s ease-out;
+}
+
+.slide-left.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+/* ---------------slide right------------------------------- */
+.slide-right {
+    opacity: 0;
+    transform: translateX(60px);
+    transition: all 0.9s ease-out;
+}
+
+.slide-right.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+/* ---------------------grow in--------------------------------------------------------- */
+.grow-in {
+    opacity: 0;
+    transform: scale(0.85);
+    transition: all 0.8s ease-out;
+}
+
+.grow-in.visible {
+    opacity: 1;
+    transform: scale(1);
+}
+/* -----------------------------float-------------------------------------------------- */
+.float-pot {
+    animation: floaty 3s ease-in-out infinite;
+}
+
+@keyframes floaty {
+    0%   { transform: translateY(0px); }
+    50%  { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+/* -----------------------------------up reveal----------------------------------------- */
+.up-reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    letter-spacing: 1px;
+    transition: all 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.up-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: 0px;
+}
+/* ---------------------------zoom-in------------------------------- */
+.zoom-in {
+    transform: scale(0.8);
+    opacity: 0;
+    transition: transform 0.8s ease, opacity 0.8s ease;
+}
+
+.zoom-in.visible {
+    transform: scale(1);
+    opacity: 1;
+}
+/* ---------------------zoom-out----------------------------------------------- */
+
+  /* //////////////////----------------/////////////////////////////// */
+
+FOOTER
+footer a:hover {
+    color: #D8CCB3 !important;
+}
+
+
+footer h5, footer h6 {
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+footer p, footer li a {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.8;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+}
+
+footer ul li a {
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+footer ul li a:hover {
+    color: #D8CCB3 !important;
+    transform: translateX(4px);
+}
+ 
+/* for footer */
+ .animated-footer {
+  opacity: 0;
+  transform: translateY(50px) scale(0.95);
+  transition: all 1s ease-out;
+}
+
+.animated-footer.active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+
+
+/* ------------------------------------------------------------------------------------------- */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

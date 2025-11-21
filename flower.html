@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Beauty of Flowers</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="flower.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-container">
+            <!-- <div class="loading-text">
+                GARDEN WORLD
+            </div> -->
+            <div class="plant-animation">
+                <div class="pot"></div>
+                <div class="soil"></div>
+                <div class="stem">
+                    <!-- <div class="leaf leaf-left"></div> -->
+                    <div class="leaf leaf-right"></div>
+                    <div class="flower">
+                        <div class="petal"></div>
+                        <div class="petal"></div>
+                        <div class="petal"></div>
+                        <div class="petal"></div>
+                        <div class="petal"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="loading-dots">
+                <span>.</span>
+                <span>.</span>
+                <span>.</span>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+  <div class="floral-body">
+                 <!-- navbar start  -->
+        <nav class="navbar navbar-expand-lg" style="background-color: #D8CCB3;">
+
+            <a class="navbar-brand fw-bold" href="#" style="color: #4c583e; font-size: 24px;">GARDEN WORLD</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+                <!-- menu -->
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold" aria-current="page" href="index.html" target="_blank" style="color: #4c583e;">HOME</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false" style="color: #4c583e;">
+                            GROWTH
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item fw-bold" href="veggies.html" target="_blank" style="color: #4c583e;">Vegetables</a></li>
+                            <li><a class="dropdown-item fw-bold" href="fruit.html" target="_blank" style="color: #4c583e;">Fruits</a></li>
+                            <li><a class="dropdown-item fw-bold" href="indoor.html" target="_blank" style="color: #4c583e;">Indoor Plants</a></li>
+                            <li><a class="dropdown-item fw-bold" href="flower.html" target="_blank" style="color: #4c583e;">Floral Plants</a></li>
+                            <li><a class="dropdown-item fw-bold" href="outdoor_gardening.html" target="_blank" style="color: #4c583e;">Outdoor Gardening </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <!-- drowpdown 1 -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false" style="color: #4c583e;">
+                            TOOLS AND ACCESSORIES
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item fw-bold" href="tools.html" target="_blank" style="color: #4c583e;">Gardening Tools</a>
+                            </li>
+                            <li><a class="dropdown-item fw-bold" href="pots.html" target="_blank" style="color: #4c583e;">Pots and Hangers</a>
+                            </li>
+                            <li><a class="dropdown-item fw-bold" href="decoration.html" target="_blank" style="color: #4c583e;">Decorative Pebbles &
+                                    Miniature Toys</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- dropdown 2 -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false" style="color: #4c583e;">
+                            TIPS
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item fw-bold" href="gardening-techniques.html" target="_blank" style="color: #4c583e;">Gardening
+                                    Techniques</a></li>
+                            <li><a class="dropdown-item fw-bold" href="soil.html" target="_blank" style="color: #4c583e;">Soil And
+                                    Fertilizers</a></li>
+                            <li><a class="dropdown-item fw-bold" href="PESTICIDES_AND_SEEDS.html" target="_blank" style="color: #4c583e;">Pesticides And
+                                    Seeds</a></li>
+                        </ul>
+                    </li>
+                    <!-- dropdown 3 -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false" style="color: #4c583e;">
+                            GARDEN HUB
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item fw-bold" href="suggestion.html" target="_blank" style="color: #4c583e;">Product
+                                    Suggestions</a>
+                            </li>
+                            <li><a class="dropdown-item fw-bold" href="info_video.html" target="_blank" style="color: #4c583e;">Informative Videos</a>
+                            </li>
+                            <li><a class="dropdown-item fw-bold" href="books.html" target="_blank" style="color: #4c583e;">Related Books</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold" href="contact.html" target="_blank" style="color: #4c583e;">CONTACT</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+        <!-- navbar end -->
+<div class="after-nav-floral">
+    <div class="container">
+        <div class="text-section">
+            <h1 style="margin-left:99px; margin-bottom: 80px;">The Beauty of Flowers</h1>
+            <p style="padding-bottom: 90px; word-spacing:normal ;">
+                A garden in full bloom is one of nature’s most enchanting creations, a sanctuary where the delicate artistry of flowers comes alive in a dazzling display of color, texture, and fragrance. As one steps into such a garden, the senses are immediately awakened by the kaleidoscope of hues that stretch as far as the eye can see: the fiery reds and vibrant oranges of tulips seem to radiate warmth, while the soft pinks of peonies and the gentle lavenders of lilacs exude a soothing calm. Each flower, with its unique shape and pattern, contributes to the harmonious composition of the garden, from the intricate spirals of sunflowers that follow the sun’s path, to the elegant symmetry of lilies that stand gracefully among the greenery. The petals themselves seem almost translucent in the morning light, glistening with dewdrops that shimmer like tiny jewels, each droplet reflecting the surrounding world in miniature perfection. Walking along the garden paths, one is met not only with the visual feast of colors but also with an orchestra of fragrances; the sweet, heady aroma of roses mingles with the subtle, honeyed scent of jasmine, while the crisp, fresh smell of newly turned soil grounds the senses, reminding visitors of the intimate connection between flowers and the earth from which they bloom. In this vibrant ecosystem, life teems in every corner: bees hum industriously as they flit from blossom to blossom, butterflies dance on gentle breezes, and hummingbirds hover gracefully, drawn by the promise of nectar, while the soft rustle of leaves and the distant song of birds form a symphony that complements the garden’s visual splendor. Beyond their physical beauty, flowers in a garden carry a deeper significance, symbolizing renewal, growth, and the fleeting nature of life; the brief yet radiant bloom of a tulip or the sudden burst of color from a cluster of marigolds reminds observers that beauty, though transient, leaves an enduring impression on the heart. Each season brings its own charm: spring awakens the garden with pastel blossoms and fresh greenery, summer saturates it with fiery colors and intoxicating scents, autumn adds a touch of melancholy with golden chrysanthemums and fading leaves, and even in winter, the promise of new buds hidden beneath frost hints at the resilience and cyclical wonder of nature. A garden, therefore, is not merely a collection of flowers; it is a living canvas, a place of reflection and inspiration where one can pause to marvel at the delicate balance of life, the artistry of nature, and the serene, unspoken joy that flowers bring. Immersed in such a setting, it is impossible not to feel a sense of wonder, gratitude, and peace, as the beauty of flowers reminds us of life’s fleeting yet extraordinary moments, and encourages us to slow down, breathe deeply, and appreciate the quiet, radiant poetry that blossoms in every corner of a well-tended garden
+            </p>
+        </div>
+        <div class="image-section">
+            <img src="https://i.pinimg.com/736x/39/1b/c6/391bc6410b6cca5d52cf597459c54453.jpg" alt="Beautiful Flowers">
+        </div>
+    </div>
+<section class="flower-section">
+  <h1>Popular Flowers for Indoor Gardening</h1>
+
+  <div class="flower-card">
+    <div class="flower-img">
+      <img src="flower/8 Tactics To Grow Roses From Cuttings.jpeg" alt="pink rose">
+    </div>
+    <div class="flower-info pt-2 slide-right">
+      <h2 style="margin-left: 90px;">____Pink Rose____</h2>
+      <p style="margin-left: 90px;">Roses are among the most cherished indoor floral plants, available in pink, red, orange, white, and yellow, each symbolizing unique emotions and charm. Among them, the pink rose stands out for its elegance and versatility, making it ideal for indoor gardening. Pink roses need bright, indirect sunlight, preferably near a south- or west-facing window, as direct sunlight can damage petals. They thrive in well-draining, nutrient-rich soil, so pots with proper drainage are essential. Moderate, consistent watering keeps the soil slightly moist, and occasional misting maintains humidity levels that prevent the leaves from drying out. Regular pruning of dead leaves and spent blooms encourages repeated flowering and keeps the plant healthy. Feeding with a balanced, water-soluble fertilizer every 3–4 weeks promotes vibrant blooms and strong foliage. Pink roses also benefit from occasional cleaning of dust from leaves to maximize photosynthesis. These roses bloom multiple times a year, offering beauty, subtle fragrance, and when combined with other rose colors, a vibrant indoor floral display that uplifts any space. Additionally, choosing varieties like “Queen Elizabeth,” “Bonica,” or “Pink Knock Out” ensures hardy growth and long-lasting blooms, perfect for beginner indoor gardeners.</p>
+    </div>
+  </div>
+
+  <div class="flower-card reverse">
+
+    <div class="flower-img">
+      <img src="flower/download (37).jpeg" alt="tulip">
+    </div>
+
+    <div class="flower-info slide-left">
+      <h2>____ pink Tulip (Tulipa)____</h2>
+      <p style="margin-right: 70px;"> Tulips are one of the most elegant and versatile indoor flowering plants, celebrated for their graceful cup-shaped blooms and bright, cheerful colors. Among these, pink tulips stand out for their soft, soothing hues, making them a favorite choice for homes, offices, and indoor gardens. Tulips are available in a variety of colors including red, white, yellow, purple, and multicolored varieties, but pink tulips bring a unique blend of beauty and subtle charm. These bulbs thrive in bright, indirect sunlight, and placing them near east-facing or south-facing windows ensures they get enough light without harsh exposure. For indoor planting, tulips require well-draining soil and moderate watering—overwatering can harm the bulbs, while keeping the soil slightly moist encourages healthy growth. Popular indoor pink tulip varieties, such as “Angelique,” “Pink Impression,” and “Apeldoorn,” are valued for their long-lasting flowers and easy care. With proper attention, indoor tulips can bring a fresh, spring-like atmosphere to any room, making them an excellent choice for floral enthusiasts who want to enjoy beauty and elegance year-round. Regular rotation of pots for even light exposure and trimming faded flowers also ensures continued flowering, making pink tulips a must-have addition for indoor floral gardens.</p>
+    </div>
+  </div>
+
+  <div class="flower-card">
+  <div class="flower-img mt-4">
+    <img src="https://i.pinimg.com/736x/38/20/29/3820297f3a9bc171042442f8a259e162.jpg" alt="African Violet">
+  </div>
+  <div class="flower-info slide-left">
+    <h2 style="margin-left: 55px;">____African Violet (Saintpaulia)____</h2>
+    <p style="margin-left: 50px; margin-bottom: 50px;">The African Violet, scientifically known as Saintpaulia, is a charming and popular indoor flowering plant admired for its compact size and vibrant blooms. These plants produce small, velvety flowers in shades of purple, pink, blue, and white, often with striking patterns, making them a colorful addition to any indoor space. African Violets thrive in bright, indirect sunlight, making them ideal for windowsills, shelves, or tabletops where light is filtered. They prefer consistently moist soil but should never be waterlogged, as overwatering can damage the delicate roots. Watering from the bottom or using a saucer helps prevent water from touching the leaves, which can cause spotting. African Violets benefit from occasional fertilization with a balanced houseplant fertilizer to encourage healthy foliage and more abundant blooms. Regularly removing old flowers and leaves helps maintain their shape and promotes continuous flowering. They also enjoy higher humidity and benefit from occasional misting or placement near other plants to maintain a favorable environment. With proper care, these plants can bloom year-round, making them an attractive, low-maintenance choice for adding color and charm to small indoor spaces</p>
+  </div>
+</div>
+</section>
+
+<section class="indoor-flowers" style="background-color: beige; font-family: chead;">
+    <h1>The Indoor Beauty of Flowers</h1>
+    <p>
+        Bringing flowers indoors transforms a simple living space into a vibrant sanctuary of life and color. Flowers, with their delicate petals, intricate shapes, and captivating fragrances, have the power to uplift moods and create an inviting atmosphere. Unlike outdoor gardens, indoor flowers offer the luxury of closeness; every detail from the subtle gradient of petal colors to the gentle sway of stems can be appreciated at an intimate level. The interplay of light through a window or the soft glow of indoor lamps highlights the unique textures and patterns of each bloom, making them focal points of aesthetic beauty. Moreover, indoor flowers can serve as natural air purifiers, subtly improving the environment while complementing home décor. Choosing a variety of flowers allows for a harmonious blend of colors and scents, creating a serene environment conducive to relaxation, creativity, and mindfulness. Flowers such as orchids, peace lilies, and African violets thrive indoors and require minimal care, making them perfect companions for busy lifestyles. Beyond their physical beauty, flowers carry symbolic meanings—love, peace, and renewal—which can resonate personally with those who nurture them. The simple act of watering, trimming, and arranging flowers fosters a sense of responsibility and connection to nature, even within an urban apartment. By integrating flowers into living spaces, one not only enhances visual appeal but also promotes mental well-being, offering a daily reminder of nature’s elegance and vitality. The indoor beauty of flowers is thus more than decoration; it is an artful, living expression that enriches both home and spirit.
+    </p>
+</section>
+ <h1 class="text-center pt-5" style="font-family: chead;"><u>beautiful flower pots</u></u></h1>
+
+<section class="flower-cards-section">
+    <div class="flower-cards">
+        <div class="card slide-left">
+            <img src="https://i.pinimg.com/1200x/f0/08/6d/f0086dc0dc0d317ae1fff8e304a94d7e.jpg" alt="marigold">
+            <h3>Marigold </h3>
+            <p>Vibrant orange and yellow flowers that brighten indoor spaces. Requires moderate sunlight and well-drained soil for healthy indoor growth.</p>
+        </div>
+        <div class="card slide-right">
+            <img src="https://i.pinimg.com/736x/91/0d/47/910d474bb9a3c7d7277882dc8e796518.jpg" alt="begonia">
+            <h3>Begonia</h3>
+            <p>Colorful flowering plant with glossy leaves. Thrives in bright, indirect light and moderate humidity, making it perfect for indoor gardening.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Summary Section -->
+<section class="flower-summary">
+  <h2 class="summary-heading">Bringing Nature Indoors</h2>
+  <p class="summary-text" style="font-family: chead;">
+    Flowers bring nature’s elegance into our homes, brightening our surroundings and uplifting our spirits. 
+    Each indoor flower, from the graceful orchids to the soothing peace lilies, adds a unique charm that connects 
+    us with the natural world. Beyond their beauty, these plants promote relaxation, creativity, and a sense of calm, 
+    turning ordinary rooms into peaceful green spaces. Caring for flowers — watering them, watching them bloom, 
+    and tending to their needs — teaches patience and love for nature. Whether placed on a windowsill, desk, or 
+    living room corner, flowers create a warm and welcoming atmosphere that inspires joy every day. In essence, 
+    indoor flowers are not just decorations; they are living companions that fill our homes with color, fragrance, 
+    and life itself.
+  </p>
+</section>
+</div>
+            
+
+            <!-- FOOTER SECTION -->
+            <footer class="animated-footer"
+                style="background-color: #4C583E; color: bisque; padding: 40px 0; margin-top: 80px;">
+
+                <div class="container">
+                    <div class="row row-cols-lg-3 row-cols-md-3 row-cols-1 g-4">
+
+                        <!-- Column 1 -->
+                        <div>
+                            <h5 class="fw-bold mb-3">GARDEN WORLD</h5>
+                            <p style="font-size: 15px; line-height: 1.6;">
+                                Your beginner-friendly guide to indoor plants, gardening tools, pots, hangers,
+                                and everything you need for a greener home.
+                            </p>
+                        </div>
+
+                        <!-- Column 2 -->
+                        <div>
+                            <h6 class="fw-bold mb-3">Quick Links</h6>
+                            <ul class="list-unstyled" style="line-height: 2;">
+                                <li><a href="#" style="text-decoration: none; color: bisque;">Home</a></li>
+                                <li><a href="#" style="text-decoration: none; color: bisque;">About</a></li>
+                                <li><a href="#" style="text-decoration: none; color: bisque;">Indoor Gardening</a></li>
+                                <li><a href="#" style="text-decoration: none; color: bisque;">Gardening Tools</a></li>
+                                <li><a href="#" style="text-decoration: none; color: bisque;">Pots & Hangers</a></li>
+                                <li><a href="#" style="text-decoration: none; color: bisque;">Informative Videos</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Column 3 -->
+                        <div>
+                            <h6 class="fw-bold mb-3">Contact</h6>
+                            <p class="mb-1">📩 gardenworld@email.com</p>
+                            <p class="mb-1">📞 +92-300-1234567</p>
+                            <p>🌿 Karachi, Pakistan</p>
+
+                            <div class="d-flex gap-3 mt-3">
+                                <a href="#" style="color: bisque; font-size: 20px;">🌐</a>
+                                <a href="#" style="color: bisque; font-size: 20px;">📘</a>
+                                <a href="#" style="color: bisque; font-size: 20px;">📸</a>
+                                <a href="#" style="color: bisque; font-size: 20px;">▶️</a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <hr style="border-color: rgba(255,255,255,0.3); margin-top: 30px;">
+
+                    <p class="text-center mt-3" style="font-size: 14px;">
+                        © 2025 Garden World — All Rights Reserved.
+                    </p>
+                </div>
+
+            </footer>
+</div>
+
+<script src="flower.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+<script>
+    window.addEventListener('load', () => {
+    // Set a timer for how long the loader shows (e.g., 3 seconds)
+    setTimeout(() => {
+        // Hide the loader
+        document.getElementById('loader').style.display = 'none';
+        // Show the main content
+        document.getElementById('content').style.display = 'block';
+    }, 3500);
+});
+
+</script>
+
+</html>
